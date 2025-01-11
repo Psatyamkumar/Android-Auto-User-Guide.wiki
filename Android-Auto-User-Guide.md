@@ -19,11 +19,11 @@ If your phone does not have the Android Auto app pre-installed, you will need to
 Ensure your phone’s operating system and the Android Auto app are both updated to their latest versions. This guarantees you have access to the latest features and security updates.
 ### 4. Connecting Your Phone to Your Car
 #### a. Wired Connection
-##### 1.	Use a USB Cable: Connect your phone to your car’s USB port using a high-quality USB cable. This is the most common method for establishing a connection.
-##### 2.	Allow Permissions: The first time you connect your phone; you’ll be prompted to grant Android Auto permissions to access various features on your device.
+Use a USB Cable: Connect your phone to your car’s USB port using a high-quality USB cable. This is the most common method for establishing a connection.
+Allow Permissions: The first time you connect your phone; you’ll be prompted to grant Android Auto permissions to access various features on your device.
 #### b. Wireless Connection
-##### 1.	Compatibility Check: Ensure both your phone and car support wireless Android Auto. Not all cars and phones support this feature.
-##### 2.	Pairing Process: Follow the pairing instructions provided by Android Auto. This typically involves connecting your phone to your car’s Bluetooth system and ensuring both devices are on the same Wi-Fi network.
+Compatibility Check: Ensure both your phone and car support wireless Android Auto. Not all cars and phones support this feature.
+Pairing Process: Follow the pairing instructions provided by Android Auto. This typically involves connecting your phone to your car’s Bluetooth system and ensuring both devices are on the same Wi-Fi network.
 ### 5. Initial Setup
 Upon connecting your phone, Android Auto will guide you through a setup process on both your phone and your car’s infotainment screen. This includes granting necessary permissions and configuring your preferences. Follow the on-screen instructions to complete the setup.
 ________________________________________
