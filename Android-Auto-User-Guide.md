@@ -71,26 +71,26 @@ ________________________________________
 ________________________________________
 ## Use Cases for Android Auto
 ### 1. Daily Commute
-#### Efficient Navigation
+#### a. Efficient Navigation
 •  Route Optimization: Use Google Maps or Waze to avoid traffic and find the quickest routes. Get real-time traffic updates and alerts to make your daily commute smoother.
-#### Hands-Free Communication
+#### b. Hands-Free Communication
 •	Safe Messaging: Send and receive text messages using voice commands. Stay connected without taking your eyes off the road.
 •	Voice Calls: Make and receive phone calls hands-free, minimizing distractions.
-#### In-Car Entertainment
+#### c. In-Car Entertainment
 •	Music Streaming: Stream your favorite music or podcasts, or listen to audiobooks. Customize you’re in-car entertainment experience based on your preferences.
 ### 2. Road Trips
-#### Trip Planning
+#### a. Trip Planning
 •	Route Management: Plan your route using detailed maps and real-time traffic updates. Explore different route options to find the best path for your trip.
-#### Local Discovery
+#### b. Local Discovery
 •	Points of Interest: Discover restaurants, attractions, and hotels along your route. Use apps like Yelp or TripAdvisor to find recommendations and reviews.
-#### Entertainment and Convenience
+#### c. Entertainment and Convenience
 •	Media Control: Enjoy uninterrupted music or podcasts during long drives. Use voice commands to control playback and manage media.
 ### 3. Errands and Short Trips
-#### Quick Navigation
+#### a. Quick Navigation
 •	Efficient Travel: Quickly get directions to your next destination, whether it’s a grocery store or a friend’s house. Avoid getting lost with real-time navigation.
-#### Convenience Features
+#### b. Convenience Features
 •	Parking and Fuel: Find nearby parking spots and gas stations. Save time and reduce stress by locating essential services easily.
-#### Voice Commands
+#### c. Voice Commands
 •	Hands-Free Operation: Use voice commands to control various aspects of Android Auto, allowing you to stay focused on driving.
 ________________________________________
 ## Conclusion
